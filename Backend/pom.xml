@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+xmlns:xsi="http://www-w3.org/2001/XMLSchema-instance"
+xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+<modelVersion>4.0.0</modelVersion>
+
+<parent>
+    <groupId>org.springframework.boot</groupId>
+    <artiFactId>spring-boot-starter-parent</artiFactId>
+    <version>3.2.0</version>
+    <relativePath/>
+</parent>
+    <groupId>com.app</groupId>
+    <artiFactId>backend</artiFactId>
+    <version>1.0.0</version>
+    <name>backend</name>
+    <description >Backend API con Sprint Boot</description>
+
+    <propierties>
+        <java.version>17</java.version>
+    </propierties>
+    
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artiFactId>spring-boot-starter-web</artiFactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artiFactId>spring-boot-starter-data-jpa</artiFactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artiFactId>spring-boot-starter-security</artiFactId>
+        </dependency>
+
+        <dependency>
+            <groupId>com-mysql</groupId>
+            <artiFactId>mysql-connector-j</artiFactId>
+            <scope>runtime<scope/>
+        </dependency>
+
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artiFactId>jjwt-api</artiFactId>
+            <version>0.12.5</version>
+        </dependency>
+
+        <dependency>
+            <groupId>io.jsonwebtoken</groupId>
+            <artiFactId>jjwt-jackson</artiFactId>
+            <version>0.12.3</version>
+            <scope>runtime</scope>
+        </dependency>
+         
+         
+        <dependency>
+            <groupId>org.proyectlombok</groupId>
+            <artiFactId>lombok</artiFactId>
+            <optional>true</optional>
+        </dependency>
+
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artiFactId>spring-boot-starter-validation</artiFactId>
+        </dependency>
+
+        
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artiFactId>spring-boot-devtools</artiFactId>
+            <scope>runtime</scope>
+            <optional>true</optional>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+        <plugin>
+                <groupId>
+                        org.springframework.boot
+                    </groupId> 
+                    <artiFactId>spring-boot-maven-plugin</artiFactId>
+                    <configuration >
+                        <excludes > 
+                            <groupId>org.proyectlombok</groupId>
+                            <artiFactId>lombok</artiFactId>
+                        </excludes>
+                    </configuration>
+        </plugin>
+            
+        </plugins>
+    </build>
+    </project>
